@@ -1,1 +1,0 @@
-dir('dataset/surprise/*.jpg')
